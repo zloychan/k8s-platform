@@ -5,7 +5,7 @@ metadata:
   namespace: checkout-dev
 spec:
   selector:
-    app: checkout
+    app.kubernetes.io/name: checkout
   ports:
     - name: http
       port: 80
