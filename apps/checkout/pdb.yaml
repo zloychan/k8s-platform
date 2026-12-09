@@ -4,7 +4,7 @@ metadata:
   name: checkout
   namespace: checkout-dev
 spec:
-  maxUnavailable: 1
+  minAvailable: 2
   selector:
     matchLabels:
       app.kubernetes.io/name: checkout
