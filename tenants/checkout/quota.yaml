@@ -7,7 +7,7 @@ metadata:
   namespace: checkout-dev
 spec:
   hard:
-    requests.cpu: 200m
+    requests.cpu: 500m
     requests.memory: 512Mi
     limits.memory: 1Gi
     pods: "8"
