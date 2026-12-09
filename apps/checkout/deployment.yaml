@@ -21,6 +21,14 @@ spec:
           ports:
             - name: http
               containerPort: 9898
-          env:
-            - name: PODINFO_UI_MESSAGE
-              value: checkout (dev)
+          envFrom:
+            - configMapRef:
+                name: checkout-settings
+          volumeMounts:
+            - name: settings
+              mountPath: /etc/checkout
+              readOnly: true
+      volumes:
+        - name: settings
+          configMap:
+            name: checkout-settings
