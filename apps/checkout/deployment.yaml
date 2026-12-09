@@ -34,8 +34,8 @@ spec:
             - name: settings
               mountPath: /etc/checkout
               readOnly: true
-                    resources:
-          requests:
+          resources:
+            requests:
               cpu: 100m
               memory: 64Mi
             limits:
