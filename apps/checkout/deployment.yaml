@@ -18,7 +18,10 @@ spec:
       topologySpreadConstraints:
         - maxSkew: 1
           topologyKey: kubernetes.io/hostname
-          whenUnsatisfiable: ScheduleAnyway
+          whenUnsatisfiable: DoNotSchedule
+          nodeTaintsPolicy: Honor
+          matchLabelKeys:
+            - pod-template-hash
           labelSelector:
             matchLabels:
               app.kubernetes.io/name: checkout
@@ -29,7 +32,7 @@ spec:
             - name: http
               containerPort: 9898
           env:
-            - name: DB_PASSWORD         # a reference to a Secret by name; the value is not here
+            - name: DB_PASSWORD
               valueFrom:
                 secretKeyRef:
                   name: checkout-db
