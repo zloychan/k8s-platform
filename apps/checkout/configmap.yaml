@@ -1,8 +1,9 @@
 apiVersion: v1
 kind: ConfigMap
 metadata:
-  name: checkout-settings
+  name: checkout-settings-v2
   namespace: checkout-dev
+immutable: true
 data:
   PODINFO_UI_MESSAGE: Black Friday
   PODINFO_UI_COLOR: "#34577c"
