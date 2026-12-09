@@ -4,5 +4,5 @@ metadata:
   name: checkout-settings
   namespace: checkout-dev
 data:
-  PODINFO_UI_MESSAGE: checkout (dev)
+  PODINFO_UI_MESSAGE: Black Friday
   PODINFO_UI_COLOR: "#34577c"
