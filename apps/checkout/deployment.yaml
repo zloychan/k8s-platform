@@ -34,6 +34,12 @@ spec:
             - name: settings
               mountPath: /etc/checkout
               readOnly: true
+          readinessProbe:
+            httpGet:
+              path: /readyz
+              port: http
+            periodSeconds: 5
+            failureThreshold: 2
           resources:
             requests:
               cpu: 100m
