@@ -1,18 +1,18 @@
 apiVersion: networking.k8s.io/v1
 kind: Ingress
 metadata:
-  name: checkout
-  namespace: checkout-dev
+  name: catalog
+  namespace: catalog-dev
 spec:
   ingressClassName: traefik
   rules:
-    - host: checkout.localtest.me
+    - host: catalog.localtest.me
       http:
         paths:
           - path: /
             pathType: Prefix
             backend:
               service:
-                name: checkout
+                name: catalog
                 port:
                   name: http

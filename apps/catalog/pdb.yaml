@@ -1,10 +1,10 @@
 apiVersion: policy/v1
 kind: PodDisruptionBudget
 metadata:
-  name: checkout
-  namespace: checkout-dev
+  name: catalog
+  namespace: catalog-dev
 spec:
   maxUnavailable: 1
   selector:
     matchLabels:
-      app.kubernetes.io/name: checkout
+      app.kubernetes.io/name: catalog

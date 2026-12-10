@@ -1,8 +1,8 @@
 apiVersion: apps/v1
 kind: Deployment
 metadata:
-  name: checkout
-  namespace: checkout-dev
+  name: catalog
+  namespace: catalog-dev
   labels:
     app.kubernetes.io/name: checkout
 spec:
