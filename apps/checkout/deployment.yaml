@@ -60,10 +60,10 @@ spec:
             failureThreshold: 2
           livenessProbe:
             httpGet:
-              path: /delay/3
+              path: /healthz
               port: http
             periodSeconds: 10
-            timeoutSeconds: 1
+            timeoutSeconds: 2
             failureThreshold: 3
           startupProbe:
             httpGet:
