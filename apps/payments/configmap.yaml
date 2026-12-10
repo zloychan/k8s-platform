@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: payments-settings-v2
+  namespace: payments-dev
+immutable: true
+data:
+  PODINFO_UI_MESSAGE: payments (dev)
+  PODINFO_UI_COLOR: "#34577c"
