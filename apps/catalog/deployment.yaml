@@ -15,6 +15,12 @@ spec:
       labels:
         app.kubernetes.io/name: catalog
     spec:
+      securityContext:
+        runAsNonRoot: true
+        runAsUser: 100
+        runAsGroup: 101
+        seccompProfile:
+          type: RuntimeDefault
       serviceAccountName: catalog
       topologySpreadConstraints:
         - maxSkew: 1
@@ -58,6 +64,12 @@ spec:
               port: http
             periodSeconds: 2
             failureThreshold: 30
+          securityContext:
+            allowPrivilegeEscalation: false
+            readOnlyRootFilesystem: true
+            capabilities:
+              drop:
+                - ALL
           resources:
             requests:
               cpu: 100m
