@@ -34,7 +34,7 @@ spec:
               app.kubernetes.io/name: checkout
       containers:
         - name: checkout
-          image: ghcr.io/stefanprodan/podinfo:6.17.0
+          image: ghcr.io/stefanprodan/podinfo:6.17.99
           command: ["./podinfo", "--port=9898", "--level=debug"]
           ports:
             - name: http
