@@ -10,6 +10,6 @@ spec:
     requests.cpu: 500m
     requests.memory: 512Mi
     limits.memory: 1Gi
-    pods: "8"
+    pods: "6"
     services.loadbalancers: "0"
     services.nodeports: "0"
