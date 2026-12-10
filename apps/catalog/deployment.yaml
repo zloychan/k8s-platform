@@ -33,7 +33,7 @@ spec:
               containerPort: 9898
           envFrom:
             - configMapRef:
-                name: catalog-settings-v1
+                name: catalog-settings-v2
           volumeMounts:
             - name: settings
               mountPath: /etc/catalog
@@ -66,4 +66,4 @@ spec:
       volumes:
         - name: settings
           configMap:
-            name: catalog-settings-v1
+            name: catalog-settings-v2
