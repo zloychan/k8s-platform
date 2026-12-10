@@ -83,9 +83,6 @@ spec:
               memory: 64Mi
             limits:
               memory: 128Mi
-        - name: debug
-          image: busybox:1.38.0
-          command: ["sleep", "86400"]
       volumes:
         - name: settings
           configMap:
