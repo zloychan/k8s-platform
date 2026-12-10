@@ -1,0 +1,20 @@
+apiVersion: networking.k8s.io/v1
+kind: NetworkPolicy
+metadata:
+  name: allow-node-probes
+  namespace: checkout-dev
+spec:
+  podSelector:
+    matchLabels:
+      app.kubernetes.io/name: checkout
+  policyTypes:
+    - Ingress
+  ingress:
+    - from:
+        - ipBlock:
+            cidr: 10.244.1.1/32
+        - ipBlock:
+            cidr: 10.244.2.1/32
+      ports:
+        - protocol: TCP
+          port: 9898
